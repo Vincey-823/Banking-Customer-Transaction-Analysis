@@ -16,6 +16,10 @@ The project uses a synthetic banking dataset containing:
 
 The dataset includes customer details, transaction information, transaction amounts, dates, branches, and transaction status.
 
+## Dashboard Preview
+
+![Banking Dashboard](Banking_Dashboard.png)
+
 ## Dashboard KPIs
 - Total Customers
 - Total Transactions
